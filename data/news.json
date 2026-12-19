@@ -1,423 +1,12 @@
 {
-  "last_updated": "2026-11-17",
-  "edition": "Semaine du 17 novembre 2026",
+  "last_updated": "2026-12-19",
+  "edition": "Semaine du 19 décembre 2026",
   "news": [
     {
-      "id": "news-3e15ac7e",
-      "date": "2026-11-13",
-      "title": "Multiples vulnérabilités dans Apple HomeView Software (13 novembre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Apple HomeView Software. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données.",
-      "context": "Renforce ta culture de cybersécurité.",
-      "related_modules": [],
-      "severity": "unevaluated",
-      "tags": [],
-      "cve": null,
-      "cvss": null,
-      "source_label": "CERT-FR",
-      "source_url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1526/"
-    },
-    {
-      "id": "news-7d7ea2a8",
-      "date": "2026-11-13",
-      "title": "Multiples vulnérabilités dans VMware Tanzu Greenplum (13 novembre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans VMware Tanzu Greenplum. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.",
-      "context": "Renforce ta culture de cybersécurité.",
-      "related_modules": [],
-      "severity": "unevaluated",
-      "tags": [],
-      "cve": null,
-      "cvss": null,
-      "source_label": "CERT-FR",
-      "source_url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1527/"
-    },
-    {
-      "id": "news-185aae1c",
-      "date": "2026-11-12",
-      "title": "Point de situation de l’opération REACTIV – octobre 2026 (12 novembre 2026)",
-      "summary": "Face à l’intensification des attaques cybercriminelles liées à des violations de données affectant les services de l’État, le Premier ministre a demandé le 1er septembre 2026 à l’Agence nationale de la sécurité des systèmes d’information (ANSSI) de mettre en place une capacité renforcée de...",
-      "context": "Renforce ta culture de cybersécurité.",
-      "related_modules": [],
-      "severity": "unevaluated",
-      "tags": [],
-      "cve": null,
-      "cvss": null,
-      "source_label": "CERT-FR",
-      "source_url": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2026-CTI-010/"
-    },
-    {
-      "id": "news-2e613090",
-      "date": "2026-11-12",
-      "title": "Vulnérabilité dans NetApp ONTAP tools pour VMware vSphere 10 (12 novembre 2026)",
-      "summary": "Une vulnérabilité a été découverte dans NetApp ONTAP tools pour VMware vSphere 10. Elle permet à un attaquant de provoquer un déni de service à distance et une atteinte à l'intégrité des données.",
-      "context": "Renforce ta culture de cybersécurité.",
-      "related_modules": [],
-      "severity": "unevaluated",
-      "tags": [],
-      "cve": null,
-      "cvss": null,
-      "source_label": "CERT-FR",
-      "source_url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1518/"
-    },
-    {
-      "id": "news-0bd9301f",
-      "date": "2026-11-12",
-      "title": "Multiples vulnérabilités dans HPE Aruba Networking Private 5G Core (12 novembre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans HPE Aruba Networking Private 5G Core. Certaines d'entre elles permettent à un attaquant de provoquer une atteinte à la confidentialité des données, une atteinte à l'intégrité des données et un contournement de la politique de sécurité.",
-      "context": "Renforce ta culture de cybersécurité.",
-      "related_modules": [],
-      "severity": "unevaluated",
-      "tags": [],
-      "cve": null,
-      "cvss": null,
-      "source_label": "CERT-FR",
-      "source_url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1503/"
-    },
-    {
-      "id": "news-dc97e144",
-      "date": "2026-11-10",
-      "title": "Vulnérabilité dans Atlassian Confluence Data Center (10 novembre 2026)",
-      "summary": "Une vulnérabilité a été découverte dans Atlassian Confluence Data Center. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
-      "context": "Renforce ta culture de cybersécurité.",
-      "related_modules": [],
-      "severity": "unevaluated",
-      "tags": [],
-      "cve": null,
-      "cvss": null,
-      "source_label": "CERT-FR",
-      "source_url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1492/"
-    },
-    {
-      "id": "news-fea8845d",
-      "date": "2026-11-10",
-      "title": "Multiples vulnérabilités dans le greffon OpenID Connect OpenID Provider (OIDC OP) pour Shibboleth (10 novembre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans le greffon OpenID Connect OpenID Provider (OIDC OP) pour Shibboleth. Elles permettent à un attaquant de provoquer un contournement de la politique de sécurité.",
-      "context": "Renforce ta culture de cybersécurité.",
-      "related_modules": [],
-      "severity": "unevaluated",
-      "tags": [],
-      "cve": null,
-      "cvss": null,
-      "source_label": "CERT-FR",
-      "source_url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1491/"
-    },
-    {
-      "id": "news-63441caf",
-      "date": "2026-11-10",
-      "title": "Vulnérabilité dans Schneider Electric EcoStruxure (10 novembre 2026)",
-      "summary": "Une vulnérabilité a été découverte dans Schneider Electric EcoStruxure. Elle permet à un attaquant de provoquer une exécution de code arbitraire.",
-      "context": "Renforce ta culture de cybersécurité.",
-      "related_modules": [],
-      "severity": "unevaluated",
-      "tags": [],
-      "cve": null,
-      "cvss": null,
-      "source_label": "CERT-FR",
-      "source_url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1494/"
-    },
-    {
-      "id": "news-7ed0a924",
-      "date": "2026-11-09",
-      "title": "Activités cyber offensives ciblant la France menées par des acteurs iraniens liés au CGRI (09 novembre 2026)",
-      "summary": "Les membres du **Centre de Coordination des Crises Cyber (C4)** \\* ont observé plusieurs attaques à but de déstabilisation menées à l’encontre des intérêts français, qu’ils sont en mesure d’imputer **aux unités cyber-offensives Shahid Shoostari et Shahid Kaveh, opérant au sein du Centre...",
-      "context": "Renforce ta culture de cybersécurité.",
-      "related_modules": [],
-      "severity": "unevaluated",
-      "tags": [],
-      "cve": null,
-      "cvss": null,
-      "source_label": "CERT-FR",
-      "source_url": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2026-CTI-009/"
-    },
-    {
-      "id": "news-4f992301",
-      "date": "2026-11-09",
-      "title": "Multiples vulnérabilités dans Apache HTTP Server (09 novembre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Apache HTTP Server. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.",
-      "context": "Touche les services réseau et leur sécurisation.",
-      "related_modules": [
-        "m10"
-      ],
-      "severity": "unevaluated",
-      "tags": [],
-      "cve": null,
-      "cvss": null,
-      "source_label": "CERT-FR",
-      "source_url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1484/"
-    },
-    {
-      "id": "news-0799f1ba",
-      "date": "2026-11-09",
-      "title": "Bulletin d'actualité CERTFR-2026-ACT-047 (09 novembre 2026)",
-      "summary": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le CERT-FR dans le cadre d'une analyse de risques pour prioriser l'application des...",
-      "context": "Renforce ta culture de cybersécurité.",
-      "related_modules": [],
-      "severity": "unevaluated",
-      "tags": [],
-      "cve": null,
-      "cvss": null,
-      "source_label": "CERT-FR",
-      "source_url": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-047/"
-    },
-    {
-      "id": "news-d4638e69",
-      "date": "2026-11-02",
-      "title": "Multiples vulnérabilités dans Tenable Identity Exposure (02 novembre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Tenable Identity Exposure. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des données.",
-      "context": "Renforce ta culture de cybersécurité.",
-      "related_modules": [],
-      "severity": "unevaluated",
-      "tags": [],
-      "cve": null,
-      "cvss": null,
-      "source_label": "CERT-FR",
-      "source_url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1436/"
-    },
-    {
-      "id": "news-1ae76863",
-      "date": "2026-11-02",
-      "title": "Multiples vulnérabilités dans les produits Synology (02 novembre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Synology. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance.",
-      "context": "Renforce ta culture de cybersécurité.",
-      "related_modules": [],
-      "severity": "unevaluated",
-      "tags": [],
-      "cve": null,
-      "cvss": null,
-      "source_label": "CERT-FR",
-      "source_url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1435/"
-    },
-    {
-      "id": "news-dbf651ed",
-      "date": "2026-11-02",
-      "title": "Multiples vulnérabilités dans Ivanti Connect Secure (02 novembre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Ivanti Connect Secure. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un contournement de la politique de sécurité. Ivanti indique que les vulnérabilités CVE-2026-104935,...",
-      "context": "Alerte sur des vulnérabilités à connaître et analyser.",
-      "related_modules": [
-        "m13"
-      ],
-      "severity": "unevaluated",
-      "tags": [
-        "CVE"
-      ],
-      "cve": "CVE-2026-104935",
-      "cvss": null,
-      "source_label": "CERT-FR",
-      "source_url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1442/"
-    },
-    {
-      "id": "news-036c7900",
-      "date": "2026-11-02",
-      "title": "Vulnérabilité dans Microsoft Visual Studio (02 novembre 2026)",
-      "summary": "Une vulnérabilité a été découverte dans Microsoft Visual Studio. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
-      "context": "Utile pour comprendre les enjeux en environnement mixte Windows/Linux.",
-      "related_modules": [],
-      "severity": "unevaluated",
-      "tags": [
-        "Windows"
-      ],
-      "cve": null,
-      "cvss": null,
-      "source_label": "CERT-FR",
-      "source_url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1441/"
-    },
-    {
-      "id": "news-b5f70935",
-      "date": "2026-11-02",
-      "title": "Vulnérabilité dans Traefik (02 novembre 2026)",
-      "summary": "Une vulnérabilité a été découverte dans Traefik. Elle permet à un attaquant de provoquer un déni de service à distance.",
-      "context": "Renforce ta culture de cybersécurité.",
-      "related_modules": [],
-      "severity": "unevaluated",
-      "tags": [],
-      "cve": null,
-      "cvss": null,
-      "source_label": "CERT-FR",
-      "source_url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1439/"
-    },
-    {
-      "id": "news-ac94a09f",
-      "date": "2026-10-30",
-      "title": "Vulnérabilité dans Stormshield Management Center (30 octobre 2026)",
-      "summary": "Une vulnérabilité a été découverte dans Stormshield Management Center. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
-      "context": "Renforce ta culture de cybersécurité.",
-      "related_modules": [],
-      "severity": "unevaluated",
-      "tags": [],
-      "cve": null,
-      "cvss": null,
-      "source_label": "CERT-FR",
-      "source_url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1429/"
-    },
-    {
-      "id": "news-5bf33d57",
-      "date": "2026-10-30",
-      "title": "Vulnérabilité dans Tenable Nessus Plugin (30 octobre 2026)",
-      "summary": "Une vulnérabilité a été découverte dans Tenable Nessus Plugin. Elle permet à un attaquant de provoquer une atteinte à la confidentialité des données.",
-      "context": "Renforce ta culture de cybersécurité.",
-      "related_modules": [],
-      "severity": "unevaluated",
-      "tags": [],
-      "cve": null,
-      "cvss": null,
-      "source_label": "CERT-FR",
-      "source_url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1425/"
-    },
-    {
-      "id": "news-4a3592cd",
-      "date": "2026-10-30",
-      "title": "Vulnérabilité dans Ruby on Rails trilogy (30 octobre 2026)",
-      "summary": "Une vulnérabilité a été découverte dans Ruby on Rails trilogy. Elle permet à un attaquant de provoquer une injection SQL (SQLi).",
-      "context": "Concerne la sécurité des applications et services web.",
-      "related_modules": [
-        "m11",
-        "m13"
-      ],
-      "severity": "unevaluated",
-      "tags": [],
-      "cve": null,
-      "cvss": null,
-      "source_label": "CERT-FR",
-      "source_url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1424/"
-    },
-    {
-      "id": "news-53845fe6",
-      "date": "2026-10-29",
-      "title": "Multiples vulnérabilités dans Veeam Backup for Microsoft 365 (29 octobre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Veeam Backup for Microsoft 365. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et une atteinte à la confidentialité des données.",
-      "context": "Utile pour comprendre les enjeux en environnement mixte Windows/Linux.",
-      "related_modules": [],
-      "severity": "unevaluated",
-      "tags": [
-        "Windows"
-      ],
-      "cve": null,
-      "cvss": null,
-      "source_label": "CERT-FR",
-      "source_url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1411/"
-    },
-    {
-      "id": "news-7d44dc49",
-      "date": "2026-10-29",
-      "title": "Multiples vulnérabilités dans Elastic Cloud Enterprise (29 octobre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Elastic Cloud Enterprise. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données.",
-      "context": "Renforce ta culture de cybersécurité.",
-      "related_modules": [],
-      "severity": "unevaluated",
-      "tags": [],
-      "cve": null,
-      "cvss": null,
-      "source_label": "CERT-FR",
-      "source_url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1419/"
-    },
-    {
-      "id": "news-50c6c3aa",
-      "date": "2026-10-29",
-      "title": "Multiples vulnérabilités dans Foxit Online Services (29 octobre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Foxit Online Services. Certaines d'entre elles permettent à un attaquant de provoquer une atteinte à la confidentialité des données, une atteinte à l'intégrité des données et une falsification de requêtes côté serveur (SSRF).",
-      "context": "Renforce ta culture de cybersécurité.",
-      "related_modules": [],
-      "severity": "unevaluated",
-      "tags": [],
-      "cve": null,
-      "cvss": null,
-      "source_label": "CERT-FR",
-      "source_url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1418/"
-    },
-    {
-      "id": "news-7f087602",
-      "date": "2026-10-28",
-      "title": "Multiples vulnérabilités dans Mitel OpenScape Endpoint Management (28 octobre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Mitel OpenScape Endpoint Management. Elles permettent à un attaquant de provoquer une élévation de privilèges et un contournement de la politique de sécurité.",
-      "context": "Renforce ta culture de cybersécurité.",
-      "related_modules": [],
-      "severity": "unevaluated",
-      "tags": [],
-      "cve": null,
-      "cvss": null,
-      "source_label": "CERT-FR",
-      "source_url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1404/"
-    },
-    {
-      "id": "news-5c10610c",
-      "date": "2026-10-28",
-      "title": "Vulnérabilité dans Axis Camera Station Pro (28 octobre 2026)",
-      "summary": "Une vulnérabilité a été découverte dans Axis Camera Station Pro. Elle permet à un attaquant de provoquer une atteinte à la confidentialité des données.",
-      "context": "Renforce ta culture de cybersécurité.",
-      "related_modules": [],
-      "severity": "unevaluated",
-      "tags": [],
-      "cve": null,
-      "cvss": null,
-      "source_label": "CERT-FR",
-      "source_url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1408/"
-    },
-    {
-      "id": "news-b918994f",
-      "date": "2026-10-21",
-      "title": "Vulnérabilité dans MongoDB PHP Driver (21 octobre 2026)",
-      "summary": "Une vulnérabilité a été découverte dans MongoDB PHP Driver. Elle permet à un attaquant de provoquer un déni de service à distance.",
-      "context": "Concerne la sécurité des applications et services web.",
-      "related_modules": [
-        "m10",
-        "m11"
-      ],
-      "severity": "unevaluated",
-      "tags": [],
-      "cve": null,
-      "cvss": null,
-      "source_label": "CERT-FR",
-      "source_url": "https://www.cert.ssi.gouv.fr/avis/CERTFR-2026-AVI-1347/"
-    },
-    {
-      "id": "news-250e5186",
-      "date": "2026-10-20",
-      "title": "Violations de données applicatives - Retour d’expérience du CERT-FR (20 octobre 2026)",
-      "summary": "En 2025, le CERT-FR a suivi près de 200 violations de données issues d’applications web. Dans de nombreux cas, ces exfiltrations ont été permises par des actions attaquantes d’un faible niveau de complexité, sans exploitation de vulnérabilité technique. Les divulgations de données ont des impacts...",
-      "context": "Renforce ta culture de cybersécurité.",
-      "related_modules": [],
-      "severity": "unevaluated",
-      "tags": [],
-      "cve": null,
-      "cvss": null,
-      "source_label": "CERT-FR",
-      "source_url": "https://www.cert.ssi.gouv.fr/cti/CERTFR-2026-CTI-008/"
-    },
-    {
-      "id": "news-91c316dd",
-      "date": "2026-10-19",
-      "title": "Multiples vulnérabilités dans Juniper Networks Session Smart Router (19 octobre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Juniper Networks Session Smart Router. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.",
-      "context": "Renforce ta culture de cybersécurité.",
-      "related_modules": [],
-      "severity": "unevaluated",
-      "tags": [],
-      "cve": null,
-      "cvss": null,
-      "source_label": "CERT-FR",
-      "source_url": "https://www.cert.ssi.gouv.fr/avis/CERTFR-2026-AVI-1337/"
-    },
-    {
-      "id": "news-ab36c242",
-      "date": "2026-10-19",
-      "title": "Multiples vulnérabilités dans Roundcube Webmail (19 octobre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Roundcube Webmail. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une falsification de requêtes côté serveur (SSRF) et une injection de code indirecte à distance (XSS).",
-      "context": "Concerne la sécurité des applications et services web.",
-      "related_modules": [
-        "m11",
-        "m13"
-      ],
-      "severity": "unevaluated",
-      "tags": [],
-      "cve": null,
-      "cvss": null,
-      "source_label": "CERT-FR",
-      "source_url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1340/"
-    },
-    {
-      "id": "news-84d194dc",
-      "date": "2026-10-16",
-      "title": "Multiples vulnérabilités dans le noyau Linux de SUSE (16 octobre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de SUSE. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, un déni de service à distance et une atteinte à la confidentialité des données.",
+      "id": "news-aa288682",
+      "date": "2026-12-18",
+      "title": "Vulnérabilité dans le noyau Linux (DirtyWrap) (18 décembre 2026)",
+      "summary": "Une vulnérabilité a été découverte dans le noyau Linux (DirtyWrap). Elle permet à un attaquant de provoquer une élévation de privilèges.",
       "context": "Touche directement les systèmes Linux que tu apprends à administrer.",
       "related_modules": [
         "m1",
@@ -431,13 +20,52 @@
       "cve": null,
       "cvss": null,
       "source_label": "CERT-FR",
-      "source_url": "https://www.cert.ssi.gouv.fr/avis/CERTFR-2026-AVI-1335/"
+      "source_url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1746/"
     },
     {
-      "id": "news-d38a3141",
-      "date": "2026-10-15",
-      "title": "Multiples vulnérabilités dans les produits Palo Alto Networks (15 octobre 2026)",
-      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Palo Alto Networks. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance. Palo Alto Networks indique que la...",
+      "id": "news-7b78e50e",
+      "date": "2026-12-18",
+      "title": "Vulnérabilité dans Sonicwall Secure Mobile Access 1000 (18 décembre 2026)",
+      "summary": "Le 17 décembre 2026, SonicWall a publié un avis de sécurité concernant la vulnérabilité CVE-2026-152654. Celle-ci permet à un attaquant distant non authentifié de contourner le mécanisme d'authentification de l'interface de programmation REST de la console de gestion des appareils Secure Mobile...",
+      "context": "Alerte sur des vulnérabilités à connaître et analyser.",
+      "related_modules": [
+        "m13"
+      ],
+      "severity": "unevaluated",
+      "tags": [
+        "CVE"
+      ],
+      "cve": "CVE-2026-152654",
+      "cvss": null,
+      "source_label": "CERT-FR",
+      "source_url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-024/"
+    },
+    {
+      "id": "news-993b3343",
+      "date": "2026-12-18",
+      "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
+      "summary": "CISA has added 10 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-146857 Mitel MiCollab SQL Injection Vulnerability CVE-2026-146859 Mitel MiCollab OS Command Injection Vulnerability CVE-2026-146868 Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability CVE-2026-146879 Mitel MiCollab Use…",
+      "context": "En lien avec la gestion des droits et des accès système.",
+      "related_modules": [
+        "m3",
+        "m5",
+        "m6"
+      ],
+      "severity": "unevaluated",
+      "tags": [
+        "CVE",
+        "Patch"
+      ],
+      "cve": "CVE-2026-146857",
+      "cvss": null,
+      "source_label": "CISA",
+      "source_url": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "id": "news-a976d4f2",
+      "date": "2026-12-17",
+      "title": "Evolution des publications vulnérabilités du CERT-FR (17 décembre 2026)",
+      "summary": "Depuis plus de 26 ans, le CERT-FR publie sur son site des avis de sécurité, alertes et bulletins d’actualité destinés à informer des vulnérabilités affectant des logiciels utilisés par ses bénéficiaires. Le CERT-FR a ainsi suivi un nombre croissant de produits (plus de 600 actuellement) d’un...",
       "context": "Renforce ta culture de cybersécurité.",
       "related_modules": [],
       "severity": "unevaluated",
@@ -445,7 +73,597 @@
       "cve": null,
       "cvss": null,
       "source_label": "CERT-FR",
-      "source_url": "https://www.cert.ssi.gouv.fr/avis/CERTFR-2026-AVI-1326/"
+      "source_url": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-053/"
+    },
+    {
+      "id": "news-b51e30e1",
+      "date": "2026-12-17",
+      "title": "Inductive Automation Ignition",
+      "summary": "View CSAF Summary Successful exploitation of this vulnerability may allow modification of database records within the datasource account's permissions. The following versions of Inductive Automation Ignition are affected: Ignition Gateway >=8.3.0|<=8.3.10, 8.1 (CVE-2026-146833) CVSS Vendor Equipment v3 6.5 Inductive Automation Ignition Gateway 1 Vulnerability Incorrect Authorization Background…",
+      "context": "Concerne l'administration et le maintien sécurisé des systèmes.",
+      "related_modules": [
+        "m6",
+        "m9",
+        "m10"
+      ],
+      "severity": "info",
+      "tags": [
+        "CVE",
+        "Patch",
+        "Outil",
+        "Réseau",
+        "Fraude"
+      ],
+      "cve": "CVE-2026-146833",
+      "cvss": 3.1,
+      "source_label": "CISA",
+      "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03"
+    },
+    {
+      "id": "news-08b7b4d4",
+      "date": "2026-12-17",
+      "title": "Lantronix Inc. EDS5000",
+      "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to make the root-privileged service create or overwrite a predictable file with attacker supplied content. The following versions of Lantronix Inc. EDS5000 are affected: EDS5000 Device Server Firmware <2.3.0.1R1 (CVE-2026-147700) CVSS Vendor Equipment v3 7.4 Lantronix Inc. EDS5000 Device Server…",
+      "context": "Implique des concepts réseau fondamentaux.",
+      "related_modules": [
+        "m4",
+        "m6",
+        "m9"
+      ],
+      "severity": "info",
+      "tags": [
+        "CVE",
+        "Patch",
+        "Outil",
+        "Réseau",
+        "Fraude"
+      ],
+      "cve": "CVE-2026-147700",
+      "cvss": 3.1,
+      "source_label": "CISA",
+      "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05"
+    },
+    {
+      "id": "news-89e05ddc",
+      "date": "2026-12-17",
+      "title": "DPS Telecom NetGuardian832-G5",
+      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to take full control of the device. The following versions of DPS Telecom NetGuardian832-G5 are affected: NetGuardian832-G5 >=v5.0B|<=v5.6I.0093 (CVE-2026-134590, CVE-2026-134906, CVE-2026-134911, CVE-2026-140328, CVE-2026-140438, CVE-2026-140439, CVE-2026-141678, CVE-2026-144494, CVE-2026-144495,…",
+      "context": "En lien avec la gestion des droits et des accès système.",
+      "related_modules": [
+        "m3",
+        "m9",
+        "m10"
+      ],
+      "severity": "info",
+      "tags": [
+        "CVE",
+        "Outil",
+        "Réseau",
+        "Fraude"
+      ],
+      "cve": "CVE-2026-134590",
+      "cvss": 3.1,
+      "source_label": "CISA",
+      "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02"
+    },
+    {
+      "id": "news-a5138e7a",
+      "date": "2026-12-17",
+      "title": "Crebri Technologies ERP",
+      "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to take over user accounts. The following versions of Crebri Technologies ERP are affected: ERP vers:all/* (CVE-2026-147536) CVSS Vendor Equipment v3 9.8 Crebri Technologies ERP 1 Vulnerability Weak Password Recovery Mechanism for Forgotten Password Background Critical Infrastructure Sectors:…",
+      "context": "En lien avec la gestion des droits et des accès système.",
+      "related_modules": [
+        "m3",
+        "m6",
+        "m9"
+      ],
+      "severity": "info",
+      "tags": [
+        "CVE",
+        "Patch",
+        "Outil",
+        "Réseau",
+        "Fraude"
+      ],
+      "cve": "CVE-2026-147536",
+      "cvss": 3.1,
+      "source_label": "CISA",
+      "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01"
+    },
+    {
+      "id": "news-fb416ba9",
+      "date": "2026-12-17",
+      "title": "Tenda Technology Co. HG15",
+      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to gain full administrative access to the device, alter firewall rules, and expose a root-owned telnet service. The following versions of Tenda Technology Co. HG15 are affected: Tenda HG15 AX1500 Wi-Fi VoIP XPON ONT <=4.0.0-260302 (CVE-2026-134905, CVE-2026-146410) CVSS Vendor Equipment v3 9.8 Tenda…",
+      "context": "En lien avec la gestion des droits et des accès système.",
+      "related_modules": [
+        "m3",
+        "m5",
+        "m9"
+      ],
+      "severity": "info",
+      "tags": [
+        "CVE",
+        "Outil",
+        "Réseau",
+        "Fraude"
+      ],
+      "cve": "CVE-2026-134905",
+      "cvss": 3.1,
+      "source_label": "CISA",
+      "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07"
+    },
+    {
+      "id": "news-3e0f02fb",
+      "date": "2026-12-17",
+      "title": "Tozed Kangwei ZLT X300 5G CPE Router",
+      "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to inject arbitrary commands, which would result in code execution. The following versions of Tozed Kangwei ZLT X300 5G CPE Router are affected: ZLT X300 / X300A 5G CPE Router <=V7.0.0.0 (CVE-2026-147761) CVSS Vendor Equipment v3 8.8 Tozed Kangwei ZLT X300 / X300A 5G CPE Router 1 Vulnerability Improper…",
+      "context": "Technique liée au scripting et à l'automatisation.",
+      "related_modules": [
+        "m5",
+        "m6",
+        "m9"
+      ],
+      "severity": "info",
+      "tags": [
+        "CVE",
+        "Outil",
+        "Réseau",
+        "Fraude"
+      ],
+      "cve": "CVE-2026-147761",
+      "cvss": 3.1,
+      "source_label": "CISA",
+      "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08"
+    },
+    {
+      "id": "news-51661a18",
+      "date": "2026-12-17",
+      "title": "Tycon Systems TPDIN-SC48-20",
+      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to operate relays and port power without authorization, disclose stored credentials, cause a denial-of-service condition, and execute arbitrary code. The following versions of Tycon Systems TPDIN-SC48-20 are affected: TPDIN-SC48-20 V3 (switch board firmware) >=All versions|<3.2.0 (CVE-2026-149932,…",
+      "context": "En lien avec la gestion des droits et des accès système.",
+      "related_modules": [
+        "m3",
+        "m6",
+        "m9"
+      ],
+      "severity": "info",
+      "tags": [
+        "CVE",
+        "Patch",
+        "Outil",
+        "Réseau",
+        "Fraude"
+      ],
+      "cve": "CVE-2026-149932",
+      "cvss": 3.1,
+      "source_label": "CISA",
+      "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09"
+    },
+    {
+      "id": "news-689311b1",
+      "date": "2026-12-17",
+      "title": "OFFIS DCMTK",
+      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to trigger a memory leak or cause a denial-of-service condition. The following versions of OFFIS DCMTK are affected: Toolkit <3.6.9, <3.7.1 (CVE-2026-125131, CVE-2026-44031, CVE-2026-125131, CVE-2026-44031) CVSS Vendor Equipment v3 7.5 OFFIS DCMTK Toolkit 2 Vulnerabilities Out-of-bounds Read, Allocation of…",
+      "context": "Concerne l'administration et le maintien sécurisé des systèmes.",
+      "related_modules": [
+        "m6",
+        "m9",
+        "m10"
+      ],
+      "severity": "info",
+      "tags": [
+        "CVE",
+        "Patch",
+        "Outil",
+        "Réseau",
+        "Fraude"
+      ],
+      "cve": "CVE-2026-125131",
+      "cvss": 3.1,
+      "source_label": "CISA",
+      "source_url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01"
+    },
+    {
+      "id": "news-31ce7bf1",
+      "date": "2026-12-17",
+      "title": "Netis Systems MW5360",
+      "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to take full control of the device, execute arbitrary commands, or disrupt network connectivity for connected systems. The following versions of Netis Systems MW5360 are affected: MW5360 Router <=V1.0.1.7563 (CVE-2026-144285) CVSS Vendor Equipment v3 10 Netis Systems MW5360 Router 1 Vulnerability Hidden…",
+      "context": "Touche les services réseau et leur sécurisation.",
+      "related_modules": [
+        "m9",
+        "m10",
+        "m13"
+      ],
+      "severity": "info",
+      "tags": [
+        "CVE",
+        "Outil",
+        "Réseau",
+        "Fraude"
+      ],
+      "cve": "CVE-2026-144285",
+      "cvss": 3.1,
+      "source_label": "CISA",
+      "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06"
+    },
+    {
+      "id": "news-f29edeaf",
+      "date": "2026-12-17",
+      "title": "LPD-MAX LPD-503",
+      "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to view and modify the device's network and Modbus configuration. The following versions of LPD-MAX LPD-503 are affected: LPD-503 vers:all/* (CVE-2026-123793) CVSS Vendor Equipment v3 9.8 LPD-MAX LPD-503 1 Vulnerability Exposed Dangerous Method or Function Background Critical Infrastructure…",
+      "context": "Touche les services réseau et leur sécurisation.",
+      "related_modules": [
+        "m9",
+        "m10",
+        "m13"
+      ],
+      "severity": "info",
+      "tags": [
+        "CVE",
+        "Outil",
+        "Réseau",
+        "Fraude"
+      ],
+      "cve": "CVE-2026-123793",
+      "cvss": 3.1,
+      "source_label": "CISA",
+      "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04"
+    },
+    {
+      "id": "news-bccd10e2",
+      "date": "2026-12-17",
+      "title": "Oxford Instruments Imaris Viewer",
+      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code. The following versions of Oxford Instruments Imaris Viewer are affected: Imaris Viewer <=11.01 (CVE-2026-155310, CVE-2026-155311) CVSS Vendor Equipment v3 7.8 Oxford Instruments Imaris Viewer 2 Vulnerabilities Access of Uninitialized Pointer,…",
+      "context": "Concerne l'administration et le maintien sécurisé des systèmes.",
+      "related_modules": [
+        "m6",
+        "m9",
+        "m10"
+      ],
+      "severity": "info",
+      "tags": [
+        "CVE",
+        "Patch",
+        "Outil",
+        "Réseau",
+        "Fraude"
+      ],
+      "cve": "CVE-2026-155310",
+      "cvss": 3.1,
+      "source_label": "CISA",
+      "source_url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02"
+    },
+    {
+      "id": "news-111cc7b3",
+      "date": "2026-12-16",
+      "title": "Vulnérabilité dans Oracle Database Server (Oracle24Shell) (16 décembre 2026)",
+      "summary": "Une vulnérabilité a été découverte dans Oracle Database Server (Oracle24Shell). Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+      "context": "Renforce ta culture de cybersécurité.",
+      "related_modules": [],
+      "severity": "unevaluated",
+      "tags": [],
+      "cve": null,
+      "cvss": null,
+      "source_label": "CERT-FR",
+      "source_url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1739/"
+    },
+    {
+      "id": "news-9d53025e",
+      "date": "2026-12-16",
+      "title": "Compromission de l'environnement de développement Redis (16 décembre 2026)",
+      "summary": "Le 14 décembre 2026, un attaquant a compromis les comptes de deux développeurs Redis et a poussé des flux de travaux malveillants dans plusieurs dépôts de l'éditeur, dont RediSearch, RedisJSON, RedisTimeSeries et le fournisseur Redis Cloud Terraform. Aikido a publié un billet de blogue (cf....",
+      "context": "Renforce ta culture de cybersécurité.",
+      "related_modules": [],
+      "severity": "unevaluated",
+      "tags": [
+        "Incident"
+      ],
+      "cve": null,
+      "cvss": null,
+      "source_label": "CERT-FR",
+      "source_url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1740/"
+    },
+    {
+      "id": "news-93827d50",
+      "date": "2026-12-15",
+      "title": "Vulnérabilité dans GitLab (15 décembre 2026)",
+      "summary": "Une vulnérabilité a été découverte dans GitLab. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+      "context": "Renforce ta culture de cybersécurité.",
+      "related_modules": [],
+      "severity": "unevaluated",
+      "tags": [],
+      "cve": null,
+      "cvss": null,
+      "source_label": "CERT-FR",
+      "source_url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1738/"
+    },
+    {
+      "id": "news-b5a3d955",
+      "date": "2026-12-15",
+      "title": "Siemens Polarion",
+      "summary": "View CSAF Summary Polarion before V2512 is affected by multiple vulnerabilities that could allow attackers to extract data, cause denial of service or execute arbitrary code. Siemens has released a new version for Polarion V2506 and recommends to update to the latest version. The following versions of Siemens Polarion are affected: Polarion V2506 vers:intdot/<2506.2610, vers:intdot/<2506.2512…",
+      "context": "Concerne l'administration et le maintien sécurisé des systèmes.",
+      "related_modules": [
+        "m6",
+        "m9",
+        "m10"
+      ],
+      "severity": "info",
+      "tags": [
+        "CVE",
+        "Patch",
+        "Outil",
+        "Réseau",
+        "Fraude"
+      ],
+      "cve": "CVE-2026-33860",
+      "cvss": 3.1,
+      "source_label": "CISA",
+      "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08"
+    },
+    {
+      "id": "news-205ab4e2",
+      "date": "2026-12-15",
+      "title": "Siemens SICAM FCM Configurator",
+      "summary": "View CSAF Summary SICAM FCM Configurator contains a Directory Path Traversal Vulnerability that allows an attacker to overwrite local files, which can lead to arbitrary code execution. Siemens is preparing fixes and recommends mitigations for products where fixes are not or not yet available. The following versions of Siemens SICAM FCM Configurator are affected: SICAM FCM Configurator vers:all/*…",
+      "context": "Concerne l'administration et le maintien sécurisé des systèmes.",
+      "related_modules": [
+        "m6",
+        "m9",
+        "m10"
+      ],
+      "severity": "info",
+      "tags": [
+        "CVE",
+        "Patch",
+        "Outil",
+        "Réseau",
+        "Fraude"
+      ],
+      "cve": "CVE-2026-121879",
+      "cvss": 3.1,
+      "source_label": "CISA",
+      "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-12"
+    },
+    {
+      "id": "news-79542950",
+      "date": "2026-12-15",
+      "title": "Siemens SIMATIC S7-1500",
+      "summary": "View CSAF Summary SIMATIC S7-1500 devices contain two vulnerabilities in PUT/GET and BRCV SFB that could allow an unauthenticated remote attacker to disclose unintended memory contents or cause a denial-of-service condition, potentially compromising the confidentiality and availability of affected devices. Siemens has released new firmware versions for affected products and recommends updating to…",
+      "context": "Implique des concepts réseau fondamentaux.",
+      "related_modules": [
+        "m4",
+        "m6",
+        "m9"
+      ],
+      "severity": "info",
+      "tags": [
+        "CVE",
+        "Patch",
+        "Outil",
+        "Windows",
+        "Réseau"
+      ],
+      "cve": "CVE-2026-136161",
+      "cvss": 3.1,
+      "source_label": "CISA",
+      "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-15"
+    },
+    {
+      "id": "news-132b7f48",
+      "date": "2026-12-15",
+      "title": "Siemens Private Mendix Platform",
+      "summary": "View CSAF Summary On November 17, 2026, the OpenJDK project released security updates addressing a critical vulnerability in the hardware-accelerated Base64 decoder in the OpenJDK HotSpot JVM, commonly referred to as \"Java4Shell\" (tracked as CVE-2026-114938). The vulnerability is a heap-based out-of-bounds write that could allow a remote, unauthenticated attacker to cause memory corruption and…",
+      "context": "Concerne l'administration et le maintien sécurisé des systèmes.",
+      "related_modules": [
+        "m6",
+        "m9",
+        "m10"
+      ],
+      "severity": "info",
+      "tags": [
+        "CVE",
+        "Patch",
+        "Outil",
+        "Réseau",
+        "Fraude"
+      ],
+      "cve": "CVE-2026-114938",
+      "cvss": 3.1,
+      "source_label": "CISA",
+      "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-09"
+    },
+    {
+      "id": "news-8368e7a6",
+      "date": "2026-12-15",
+      "title": "Advance Care IP Nurse Call System",
+      "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated remote attacker to modify the device settings. The following versions of Advance Care IP Nurse Call System are affected: IP Nurse Call System (web management interface) vers:all/* (CVE-2026-146700) CVSS Vendor Equipment v3 5.3 Advance Care IP Nurse Call System (web management interface) 1 Vulnerability…",
+      "context": "Touche les services réseau et leur sécurisation.",
+      "related_modules": [
+        "m9",
+        "m10",
+        "m13"
+      ],
+      "severity": "info",
+      "tags": [
+        "CVE",
+        "Outil",
+        "Réseau",
+        "Fraude"
+      ],
+      "cve": "CVE-2026-146700",
+      "cvss": 3.1,
+      "source_label": "CISA",
+      "source_url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-349-01"
+    },
+    {
+      "id": "news-ff08dd01",
+      "date": "2026-12-15",
+      "title": "Siemens WIBU CodeMeter Runtime",
+      "summary": "View CSAF Summary WIBU Systems published information about multiple vulnerabilities and associated fix releases of CodeMeter Runtime, a product provided by WIBU Systems and used in several Siemens industrial products. Siemens has released new versions for several of the affected products and recommends updating to the latest versions. The following versions of Siemens WIBU CodeMeter Runtime are…",
+      "context": "En lien avec la gestion des droits et des accès système.",
+      "related_modules": [
+        "m3",
+        "m6",
+        "m9"
+      ],
+      "severity": "info",
+      "tags": [
+        "CVE",
+        "Patch",
+        "Outil",
+        "Réseau",
+        "Fraude"
+      ],
+      "cve": "CVE-2026-81572",
+      "cvss": 3.1,
+      "source_label": "CISA",
+      "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17"
+    },
+    {
+      "id": "news-fb856193",
+      "date": "2026-12-15",
+      "title": "Schneider Electric PowerLogic Engineering Suite",
+      "summary": "View CSAF Summary Schneider Electric is aware of a vulnerability in its PowerLogic Engineering Suite (PLES) product The PowerLogic Engineering Suite (PLES) product is a configuration software for digital protection, metering and control devices, providing a unified environment for configuration, integration, testing and maintenance Failure to apply the remediations provided below may risk…",
+      "context": "En lien avec la gestion des droits et des accès système.",
+      "related_modules": [
+        "m3",
+        "m6",
+        "m9"
+      ],
+      "severity": "info",
+      "tags": [
+        "CVE",
+        "Patch",
+        "Incident",
+        "Outil",
+        "Réseau"
+      ],
+      "cve": "CVE-2026-132613",
+      "cvss": 3.1,
+      "source_label": "CISA",
+      "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05"
+    },
+    {
+      "id": "news-8e91a076",
+      "date": "2026-12-15",
+      "title": "Siemens Building X Access for Android/iOS",
+      "summary": "View CSAF Summary Building X Access app contains multiple vulnerabilities related to handling of OAuth authorization. These vulnerabilities could allow attackers to obtain access tokens and potentially gain unauthorized access to affected application functionality and data. Siemens has released new versions for the affected products and recommends to update to the latest versions. The following…",
+      "context": "Concerne l'administration et le maintien sécurisé des systèmes.",
+      "related_modules": [
+        "m6",
+        "m9",
+        "m10"
+      ],
+      "severity": "info",
+      "tags": [
+        "CVE",
+        "Patch",
+        "Outil",
+        "Réseau",
+        "Fraude"
+      ],
+      "cve": "CVE-2026-101194",
+      "cvss": 3.1,
+      "source_label": "CISA",
+      "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-06"
+    },
+    {
+      "id": "news-0202ce97",
+      "date": "2026-12-15",
+      "title": "Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System",
+      "summary": "View CSAF Summary Schneider Electric is aware of a critical vulnerability CVE-2026-127148, part of the PLC2Shell research project, affecting the CODESYS Control runtime and affecting multiple Schneider Electric products. Failure to apply mitigations provided below may risk unauthenticated remote code execution which could result in disruption of normal system operations and compromise of the…",
+      "context": "Implique des concepts réseau fondamentaux.",
+      "related_modules": [
+        "m4",
+        "m6",
+        "m9"
+      ],
+      "severity": "info",
+      "tags": [
+        "CVE",
+        "Patch",
+        "Incident",
+        "Outil",
+        "Réseau"
+      ],
+      "cve": "CVE-2026-127148",
+      "cvss": 3.1,
+      "source_label": "CISA",
+      "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04"
+    },
+    {
+      "id": "news-20642487",
+      "date": "2026-12-15",
+      "title": "Schneider Electric Google Brotli Decoder",
+      "summary": "View CSAF Summary Schneider Electric is aware of a critical vulnerability, commonly referred to as Node2Shell, Brotli2Shell, HTTP2Shell, or Broccoli2Shell, affecting the Google Brotli decompression library. This vulnerability impacts several third-party software components, including Node.js and Microsoft .NET, used in Schneider Electric products. Successful exploitation of this vulnerability…",
+      "context": "Concerne l'administration et le maintien sécurisé des systèmes.",
+      "related_modules": [
+        "m6",
+        "m9",
+        "m10"
+      ],
+      "severity": "info",
+      "tags": [
+        "CVE",
+        "Patch",
+        "Incident",
+        "Outil",
+        "Windows"
+      ],
+      "cve": "CVE-2026-111497",
+      "cvss": 3.1,
+      "source_label": "CISA",
+      "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03"
+    },
+    {
+      "id": "news-3db32f27",
+      "date": "2026-12-15",
+      "title": "Siemens SCALANCE LPE9403 and LPE9423",
+      "summary": "View CSAF Summary SCALANCE LPE9403 and LPE9423 with Firmware ≤ V5.0 contain memory corruption vulnerabilities. This could allow an unauthenticated attacker with adjacent network access to cause a denial-of-service condition. Siemens recommends mitigations for products where fixes are not or not yet available. The following versions of Siemens SCALANCE LPE9403 and LPE9423 are affected: SCALANCE…",
+      "context": "En lien avec la gestion des droits et des accès système.",
+      "related_modules": [
+        "m3",
+        "m6",
+        "m9"
+      ],
+      "severity": "info",
+      "tags": [
+        "CVE",
+        "Patch",
+        "Outil",
+        "Réseau",
+        "Fraude"
+      ],
+      "cve": "CVE-2026-101197",
+      "cvss": 3.1,
+      "source_label": "CISA",
+      "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-10"
+    },
+    {
+      "id": "news-f3880661",
+      "date": "2026-12-15",
+      "title": "Siemens debsbom",
+      "summary": "View CSAF Summary debsbom contains an improper checksum verification vulnerability in its download functionality that could allow an attacker to introduce modified source files without detection. Successful exploitation could compromise the integrity of downloaded source packages. Siemens has released a new version for debsbom and recommends to update to the latest version. The following versions…",
+      "context": "Concerne l'administration et le maintien sécurisé des systèmes.",
+      "related_modules": [
+        "m6",
+        "m9",
+        "m10"
+      ],
+      "severity": "info",
+      "tags": [
+        "CVE",
+        "Patch",
+        "Outil",
+        "Réseau",
+        "Fraude"
+      ],
+      "cve": "CVE-2026-137897",
+      "cvss": 3.1,
+      "source_label": "CISA",
+      "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18"
     }
   ]
 }
